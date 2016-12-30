@@ -9,10 +9,6 @@ who sees the scoreboard
     not implemented in this version.
 
 `%ONLINECOUNT%` will be replaced with the number of online players
-
-    Using "PLAYERNAME"/"PLAYERBALANCE" together with "ONLINECOUNT"
-    is not recommended for large servers because it has to compute
-    a new scoreboard for every player if a player leaves or joines
     
 `%COUNTDOWN%` will be replaced with the time left of the countdown. The time is wrapped into hours, minutes and seconds.
 
@@ -21,5 +17,10 @@ who sees the scoreboard
 `%MTIME%` is the current time Minecraft. Updates every 8.35 seconds aka every 10 Minecraft-Minutes.
 
 `%STIME%` is the time the server has. Updates every 60 seconds.
+
+    Using "PLAYERNAME"/"PLAYERBALANCE" together with other placeholders
+    that will regularly update the scoreboard is not recommended for 
+    large servers because it has to compute a new scoreboard for every 
+    player
 
 ![Placeholders](https://github.com/byYottaFLOPS/EasyScoreboards/blob/master/screenshots/screenshot5_placeholders.png?raw=true)
