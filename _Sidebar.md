@@ -1,3 +1,5 @@
+# [Home](https://github.com/byYottaFLOPS/EasyScoreboards/wiki)
+
 ## Content
 1. [Installation](https://github.com/byYottaFLOPS/EasyScoreboards/wiki/Installation)
 2. [Commands](https://github.com/byYottaFLOPS/EasyScoreboards/wiki/Commands)
