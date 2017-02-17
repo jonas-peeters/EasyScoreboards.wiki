@@ -1,11 +1,18 @@
 ### Placeholders
+
+    Using placeholders that require a custom scoreboard for every player
+    while using some that require a lot of updating should be done with 
+    care on large servers because this will be very CPU intensive.
+
 `%PLAYERNAME%` will be replaced with the name of the player
 who sees the scoreboard
 
 `%PLAYERBALANCE%` will show the balance of the player, if you have installed an economy plugin, that uses the Sponge Economy API
 
-    Please note that the usage of `PLAYERBALANCE` will give you  
-    an error in the console on 1.8 because the economy API is 
+`%PLAYERBALANCEWRAP%` will show the balance of the player in a parsed style like *1.2k* or *34.5m*
+
+    Please note that the usage of `%PLAYERBALANCE%` and `%PLAYERBALANCEWRAP%`
+    will give you an error in the console on 1.8 because the economy API is 
     not implemented in this version.
 
 `%ONLINECOUNT%` will be replaced with the number of online players
@@ -18,9 +25,5 @@ who sees the scoreboard
 
 `%STIME%` is the time the server has. Updates every 60 seconds.
 
-    Using "PLAYERNAME"/"PLAYERBALANCE" together with other placeholders
-    that will regularly update the scoreboard is not recommended for 
-    large servers because it has to compute a new scoreboard for every 
-    player
 
 ![Placeholders](https://github.com/byYottaFLOPS/EasyScoreboards/blob/master/screenshots/screenshot5_placeholders.png?raw=true)
