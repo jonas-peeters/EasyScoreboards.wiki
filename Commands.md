@@ -1,13 +1,6 @@
 You can begin every command with either `/esb` or `/easyscoreboard`. They will do the exact same thing.
 
 ### Scoreboard
-
-The main command to edit the scoreboard is `/esb set <Line> <Text>`.
-
-`<Line>` is the line of the scoreboard and can be anything between 0 and 15. The line 0 is the title of the scoreboard.
-
-`<Text>` Is the text the line will contain. To use spaces in the text us quotation marks e.g. `"Welcome to the server"`. The text can contain color and style codes and placeholders. To use multiple colors and styles separate the single parts with semicolons (;) e.g. `/esb set 0 "&l&aWelcome; &6to the server"`
-
 `/esb clear` will clear the complete scoreboard. Use this command with caution as there is no way to get your scoreboard back.
 
 `/esb hide` hides the scoreboard from the player who uses this command. This can be useful if the scoreboard is used as a way to show a tutorial to new players.
@@ -29,6 +22,7 @@ On top of the scoreboard EasyScoreboard also delivers a complete countdown syste
     If you want to use quotation marks (") in the command, just replace them with
     single quotation marks (')
 
+`/esb countdown add <Seconds>` Add some time to the countdown. This won't affect the config.
 
 `/esb countdown xp <true/false>` Choose if the countdown should be shown in the experience bar of the players.
 
