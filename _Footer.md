@@ -1,4 +1,1 @@
-
-***
-
-EasyScoreboard by YottaFLOPS
+by YottaFLOPS
