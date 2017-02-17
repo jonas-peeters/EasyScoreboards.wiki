@@ -3,8 +3,6 @@
 
 > easyscoreboard.use 
 
-> easyscoreboard.set 
-
 > easyscoreboard.clear 
 
 > easyscoreboard.show
@@ -20,6 +18,8 @@
 > easyscoreboard.countdown.use
 
 > easyscoreboard.countdown.set
+
+> easyscoreboard.countdown.add
 
 > easyscoreboard.countdown.start
 
