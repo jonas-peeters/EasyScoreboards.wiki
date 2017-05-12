@@ -10,3 +10,4 @@ Welcome to the EasyScoreboards wiki!
     2. [Styles](https://github.com/byYottaFLOPS/EasyScoreboards/wiki/Styles)
     3. [Placeholders](https://github.com/byYottaFLOPS/EasyScoreboards/wiki/Placeholders)
 4. [Permissions](https://github.com/byYottaFLOPS/EasyScoreboards/wiki/Permissions)
+5. [Contributing](https://github.com/byYottaFLOPS/EasyScoreboards/wiki/Contributing)
