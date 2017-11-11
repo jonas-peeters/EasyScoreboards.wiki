@@ -1,24 +1,63 @@
 The config file can be found in config/de_yottaflops_easyscoreboard.conf
 
 ***
-This is an example of a config file:
+
+This is example config showing how to use placeholders as the line number:
 
     scoreboard {
-      countdown {
-        chat=true
-        command="say The countdown is over"
-        time=11
-        title=true
-        xp=false
-      }
-      hideFor=" "
-      lines=[
-        "number=%TPS%, text=TPS:",
-        "number=-1, text=Hello %PLAYERNAME%",
-        "number=%ONLINECOUNT%, text=Players online:"
-      ]
-      showForAll=true
+        countdown {
+            chat=true
+            command="say The countdown is over"
+            time=11
+            title=true
+            xp=false
+        }
+        hideFor=" "
+        lines=[
+            "number=%TPS%, text=TPS:",
+            "number=-1, text=Hello %PLAYERNAME%",
+            "number=%ONLINECOUNT%, text=Players online:"
+        ]
+        showForAll=true
     }
+
+Result:
+
+![](https://github.com/byYottaFLOPS/EasyScoreboards/blob/master/screenshots/screenshot_6.png)
+
+***
+
+And here is another example config using some placeholders from the PlaceholderAPI:
+
+    scoreboard {
+        countdown {
+            chat=true
+            command="say The countdown is over"
+            time=11
+            title=true
+            xp=false
+        }
+        hideFor=" "
+        lines=[
+            "number=-1, text=&aHello %player_name%",
+            "number=9, text=&5Welcome to the; &ese;&6rv;&cer",
+            "number=8, text=--------------------",
+            "number=7, text=&aTime Played:",
+            "number=6, text=    %player_time_played%",
+            "number=5, text=--------------------",
+            "number=4, text=&aPlayers Online:",
+            "number=3, text=    %server_online%",
+            "number=2, text=--------------------",
+            "number=1, text=&aCountdown:",
+            "number=0, text=    %COUNTDOWN%",
+        ]
+        placeholderUpdateTicks=20
+        showForAll=true
+    }
+
+Result:
+
+![](https://github.com/byYottaFLOPS/EasyScoreboards/blob/master/screenshots/Result.png)
 
 ***
 
