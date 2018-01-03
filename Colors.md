@@ -16,6 +16,6 @@
 * `DARK_GRAY` or `&8`
 * `BLACK` or `&0`
 
-These will be replaced with the equivalent color.
+These will be removed and the text will be in the equivalent color. To use multiple colors in one line place a semicolon after each section.
 
 ![Colors](https://github.com/byYottaFLOPS/EasyScoreboards/blob/master/screenshots/screenshot4_colors.png?raw=true)
