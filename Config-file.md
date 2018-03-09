@@ -2,7 +2,7 @@ The config file can be found in config/de_yottaflops_easyscoreboard.conf
 
 ***
 
-This is example config showing how to use placeholders as the line number:
+## This is example config showing how to use placeholders as the line number:
 
     scoreboard {
         countdown {
@@ -19,6 +19,9 @@ This is example config showing how to use placeholders as the line number:
             "number=%ONLINECOUNT%, text=Players online:"
         ]
         showForAll=true
+        tabFooter=""
+        tabHeader=""
+        tabRemovePlayerNames=false
     }
 
 Result:
@@ -27,7 +30,7 @@ Result:
 
 ***
 
-And here is another example config using some placeholders from the PlaceholderAPI:
+## And here is another example config using some placeholders from the PlaceholderAPI:
 
     scoreboard {
         countdown {
@@ -53,11 +56,38 @@ And here is another example config using some placeholders from the PlaceholderA
         ]
         placeholderUpdateTicks=20
         showForAll=true
+        tabFooter=""
+        tabHeader=""
+        tabRemovePlayerNames=false
     }
 
 Result:
 
 ![](https://github.com/byYottaFLOPS/EasyScoreboards/blob/master/screenshots/Result.png)
+
+***
+
+## Example for the tab bar:
+
+    scoreboard {
+        countdown {
+            chat=true
+            command="say The countdown is over"
+            time=11
+            title=true
+            xp=false
+        }
+        hideFor=""
+        lines=[]
+        placeholderUpdateTicks=20
+        showForAll=true
+        tabFooter=""
+        tabHeader="&l&6Welcome;&l&d %player_name%;\n&ato the;&a&l best;&a server in the world\n\n;With this feature you can basically write\n whatever you want into the tab bar. ;\n\n&a(These things are so stylish!)"
+        tabRemovePlayerNames=true
+    }
+
+Result:
+![](https://raw.githubusercontent.com/byYottaFLOPS/EasyScoreboards/master/screenshots/screenshot6_tabbar.png)
 
 ***
 
